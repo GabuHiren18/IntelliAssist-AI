@@ -1,0 +1,26 @@
+# IntelliAssist AI - Smart Document AI Assistant
+# Core app
+streamlit>=1.35.0
+python-dotenv>=1.0.1
+
+# Document parsing
+pypdf>=4.2.0
+python-docx>=1.1.2
+
+# NLP / embeddings / vector search
+sentence-transformers==3.4.1
+transformers==4.46.3
+faiss-cpu>=1.8.0
+scikit-learn>=1.4.2
+nltk>=3.8.1
+
+# Summarisation + sentiment (local Hugging Face models, no API key needed)
+transformers>=4.41.0
+torch>=2.2.0
+
+# Optional cloud LLM backends for RAG answer generation (only one is required)
+openai>=1.30.0
+google-generativeai>=0.6.0
+
+# LangChain (used for its text-chunking utility only)
+langchain-text-splitters>=0.2.0
